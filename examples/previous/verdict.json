@@ -1,0 +1,42 @@
+{
+  "active_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+  "approval_verdict_sha256": "8afcab3af4500263e25841835c574465438b8d77f4afc5def62c2ee9daacbfd3",
+  "approved_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+  "checks": [
+    {
+      "age_seconds": 105.0,
+      "check": "Site A routing neighbor",
+      "expected": "established",
+      "observed": "established",
+      "observed_at": "2026-12-20T04:01:15Z",
+      "reason": "Matches expectation",
+      "status": "pass"
+    },
+    {
+      "age_seconds": 170.0,
+      "check": "Site B optics",
+      "expected": "up",
+      "observed": "up",
+      "observed_at": "2026-12-20T04:00:10Z",
+      "reason": "Observation is stale",
+      "status": "pending"
+    }
+  ],
+  "evaluated_at": "2026-12-20T04:03:00+00:00",
+  "open_checks": [
+    {
+      "age_seconds": 170.0,
+      "check": "Site B optics",
+      "expected": "up",
+      "observed": "up",
+      "observed_at": "2026-12-20T04:00:10Z",
+      "reason": "Observation is stale",
+      "status": "pending"
+    }
+  ],
+  "reconciliation_status": "keep_open",
+  "report_changes": [],
+  "restored_at": "2026-12-20T04:00:00+00:00",
+  "reviewer": "Fictional change reviewer",
+  "status": "keep_open"
+}
