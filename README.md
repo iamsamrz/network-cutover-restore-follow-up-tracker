@@ -37,4 +37,13 @@ Valid comparisons write `handoff.md` and `followup.json` to a new directory. Inv
 
 Run unit tests with `python3 -m unittest discover -s tests -v`. GitHub Actions rebuilds the bundled samples and verifies all five two-site cases against released dependencies.
 
+CI requires at least 95% combined line and branch coverage for the tracker. To check it locally with Python 3.14:
+
+```bash
+python -m pip install coverage==7.15.4
+python -m coverage run --branch --source=tracker -m unittest discover -s tests -v
+python -m coverage json -o coverage.json
+python -c 'import json; raise SystemExit(json.load(open("coverage.json"))["totals"]["percent_covered"] < 95)'
+```
+
 [Changelog](CHANGELOG.md)
